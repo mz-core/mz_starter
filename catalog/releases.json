@@ -108,10 +108,10 @@
     },
     {
       "id": "mz_org",
-      "version": "0.1.0",
-      "tag": "mz_org-v0.1.0",
-      "asset": "mz_org-v0.1.0.zip",
-      "sha256": "sha256:7d4d438c7458a566f36afdbb68db10811a2398bbcc5f19e9585e7d77583875dd"
+      "version": "0.1.1",
+      "tag": "mz_org-v0.1.1",
+      "asset": "mz_org-v0.1.1.zip",
+      "sha256": "sha256:72e7a3c0154c4a1bad58443497ebd7f046f5e2aa280a3673198f1a5c50946001"
     },
     {
       "id": "mz_target",
@@ -175,6 +175,13 @@
       "tag": "mz_navigation-v1.1.0",
       "asset": "mz_navigation-v1.1.0.zip",
       "sha256": "sha256:227dc45c724b0a48929553dc0b892cec225c6a22211dc03296271c2e10912080"
+    },
+    {
+      "id": "mz_sd_bridge",
+      "version": "0.0.2",
+      "tag": "mz_sd_bridge-v0.0.2",
+      "asset": "mz_sd_bridge-v0.0.2.zip",
+      "sha256": "sha256:239392b5e6ac1cab47a59d816ef6765ed8ca0b8a5ef3802ddd2768a11e5a875a"
     },
     {
       "id": "sd-phone",
