@@ -544,12 +544,12 @@
       "type": "fivem_resource",
       "group": "[mz]",
       "repository": "https://github.com/mz-core/mz_org",
-      "visibility": "private",
-      "source": "private_release_requires_authorization",
-      "version": "0.1.0",
-      "tag": "",
-      "asset": "",
-      "sha256": "",
+      "visibility": "public",
+      "source": "github_release",
+      "version": "0.1.1",
+      "tag": "mz_org-v0.1.1",
+      "asset": "mz_org-v0.1.1.zip",
+      "sha256": "sha256:72e7a3c0154c4a1bad58443497ebd7f046f5e2aa280a3673198f1a5c50946001",
       "dependencies": [
         "ox_lib",
         "mz_core",
@@ -565,7 +565,7 @@
       ],
       "mutable_policy": "unknown_preserve",
       "channel": "stable",
-      "availability": "release_missing"
+      "availability": "metadata_only_unverified"
     },
     {
       "id": "mz_target",
@@ -859,10 +859,10 @@
       "repository": "https://github.com/mz-core/mz_sd_bridge",
       "visibility": "public",
       "source": "github_release",
-      "version": "0.0.1",
-      "tag": "",
-      "asset": "",
-      "sha256": "",
+      "version": "0.0.2",
+      "tag": "mz_sd_bridge-v0.0.2",
+      "asset": "mz_sd_bridge-v0.0.2.zip",
+      "sha256": "sha256:239392b5e6ac1cab47a59d816ef6765ed8ca0b8a5ef3802ddd2768a11e5a875a",
       "dependencies": [
         "mz_core",
         "mz_inventory"
@@ -872,8 +872,8 @@
         "server/main.lua"
       ],
       "mutable_policy": "unknown_preserve",
-      "channel": "prerelease",
-      "availability": "release_missing"
+      "channel": "stable",
+      "availability": "metadata_only_unverified"
     },
     {
       "id": "sd-phone",
